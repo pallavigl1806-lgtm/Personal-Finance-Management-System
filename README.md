@@ -1,75 +1,113 @@
-
 # Personal Finance Management System
 
-## Project Description
-A MERN stack web application that helps users manage their personal finances by tracking income, expenses, monthly budgets and financial reports.
+## Project Overview
+The Personal Finance Management System is a MERN stack web application designed to help users manage their personal income, expenses and budgets. It provides a simple dashboard to monitor financial activities and understand spending patterns.
+
+## Technologies Used
+- Frontend: React.js, Vite, CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas
+- Authentication: JWT and bcryptjs
+- Charts: Recharts
+- API Testing: PowerShell
 
 ## Features
-- User registration and login
-- Secure authentication using JWT
-- Add, view, edit and delete transactions
-- Search and filter transactions
-- Dashboard with income, expenses and balance
-- Monthly category-wise budget tracking
-- Budget spending progress indicator
-- Financial reports with charts
-- MongoDB database integration
-- Input validation and error handling
-
-## Technology Stack
-- MongoDB Atlas
-- Express.js
-- React.js
-- Node.js
-- Vite
-- Mongoose
-- JWT
-- bcryptjs
-- Axios
-- Recharts
+- User registration and login.
+- Secure authentication using JWT.
+- Dashboard displaying total income, expenses and balance.
+- Add, view, update and delete transactions.
+- Search and filter transactions.
+- Monthly budget management.
+- Reports with income and expense charts.
+- Input validation and error handling.
+- MongoDB database integration.
 
 ## Project Structure
-- frontend/ - React application
-- backend/ - Express API and MongoDB integration
+
+```text
+Personal-Finance-Management-System/
+├── backend/
+│   ├── src/
+│   │   ├── config/
+│   │   ├── controllers/
+│   │   ├── middleware/
+│   │   ├── models/
+│   │   ├── routes/
+│   │   ├── utils/
+│   │   ├── app.js
+│   │   └── server.js
+│   ├── .env.example
+│   └── package.json
+├── frontend/
+│   ├── src/
+│   └── package.json
+├── docs/
+└── README.md
+```
 
 ## Installation and Setup
 
-### 1. Clone the repository
-git clone https://github.com/pallavigl1806-lgtm/Personal-Finance-Management-System.git
+### 1. Clone Repository
 
-### 2. Install backend dependencies
+```bash
+git clone https://github.com/pallavigl1806-lgtm/Personal-Finance-Management-System.git
+cd Personal-Finance-Management-System
+```
+
+### 2. Backend Setup
+
+```bash
 cd backend
 npm install
+```
 
-Create a `.env` file inside the backend folder using `.env.example` as a reference.
+Create a `.env` file using `.env.example` and configure:
+- PORT
+- MONGO_URI
+- JWT_SECRET
 
-### 3. Start the backend
+Start backend:
+
+```bash
 npm run dev
+```
 
-### 4. Install frontend dependencies
+### 3. Frontend Setup
+
 Open another terminal:
 
+```bash
 cd frontend
 npm install
-
-### 5. Start the frontend
 npm run dev
+```
+
+Open http://localhost:5173 in your browser.
 
 ## Testing
-The following workflows were tested:
-- User registration and login
-- Transaction creation, editing and deletion
-- Transaction search and filtering
-- Monthly budget creation
-- Expense tracking against budgets
-- Financial reports and charts
 
-## Code0 Usage
-Development activities using the Code0 VS Code extension will be documented here after completing and verifying them.
+The following functionality has been tested:
+- MongoDB Atlas connection.
+- User login and JWT token generation.
+- Adding transactions.
+- Rejection of transactions with zero amount.
+- Dashboard page.
+- Transactions page.
+- Budget page.
+- Reports page and charts.
 
-## Screenshots
-Screenshots of the application will be added here.
+## Security
+- Passwords are hashed using bcryptjs.
+- JWT authentication protects user routes.
+- Environment variables are used for sensitive configuration.
+- `.env` files are excluded from Git.
 
-## Known Limitations
-- The application currently uses local development configuration.
-- Deployment and additional testing are pending.
+## Future Enhancements
+- Export financial reports.
+- Advanced spending analytics.
+- Transaction pagination.
+- Additional budget management options.
+
+## GitHub Repository
+
+https://github.com/pallavigl1806-lgtm/Personal-Finance-Management-System
